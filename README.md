@@ -27,6 +27,7 @@
 | ------------- | ------------- | -------------|
 | Small Language Models Need Strong Verifiers to Self-Correct Reasoning (UMich 2024)  |  | [ACL](https://arxiv.org/pdf/2404.17140)|
 | Fine-Tuning with Divergent Chains of Thought Boosts Reasoning Through Self-Correction in Language Models (TUDa 2024)  |  | [arXiv](http://arxiv.org/abs/2407.03181)|
+| Translate-and-Revise: Boosting Large Language Models for Constrained Translation (NEU 2024) | | [CCL](https://aclanthology.org/2024.ccl-1.82/) |
 
 ## Hallucination Alleviation
 | Paper  | Description | Link |
